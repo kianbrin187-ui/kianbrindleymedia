@@ -1,5 +1,5 @@
 // Put your email between the quotes, e.g. "hello@example.com"
-const EMAIL = "";
+const EMAIL = "kianbrindleymedia@hotmail.com";
 const f = document.getElementById("f");
 if (f) f.addEventListener("submit", e => {
   e.preventDefault();
